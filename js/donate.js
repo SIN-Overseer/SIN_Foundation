@@ -1,0 +1,1 @@
+// Stripe donation logic placeholder
